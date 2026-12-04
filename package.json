@@ -1,10 +1,14 @@
 {
   "scripts": {
+    "dev:ts": "tsc --watch",
+    "build:ts": "tsc",
+    "check": "tsc --noEmit",
     "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch=always",
     "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.3",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
   }
 }

@@ -9,7 +9,7 @@
 </head>
 
 <body class="min-h-screen bg-gradient-to-b from-purple-700 to-purple-950 font-sans text-white antialiased">
-     <header class="w-full bg-purple-950/40 backdrop-blur-md border-b border-white/10 p-6">
+    <header class="w-full bg-purple-950/40 backdrop-blur-md border-b border-white/10 p-6">
         <div class="w-full flex flex-col md:flex-row items-center justify-between gap-4">
             <div class="text-center md:text-left">
                 <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white drop-shadow-md">
@@ -46,22 +46,30 @@
         <section aria-labelledby="classificacao-titulo">
             <div class="mb-6">
                 <p class="text-sm font-semibold uppercase text-cyan-200">Nordeste Camp · Temporada 2026</p>
-                <h2 id="classificacao-titulo" class="mt-1 text-3xl font-extrabold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">Classificação</h2>
-                <p class="mt-2 max-w-2xl text-white/80">Consulte as classificações separadas para torneios por equipes e disputas individuais.</p>
+                <h2 id="classificacao-titulo"
+                    class="mt-1 text-3xl font-extrabold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
+                    Classificação</h2>
+                <p class="mt-2 max-w-2xl text-white/80">Consulte as classificações separadas para torneios por equipes e
+                    disputas individuais.</p>
             </div>
 
             <section id="torneio-equipes" aria-labelledby="tabela-titulo" class="mb-10 scroll-mt-6">
                 <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
                     <div>
-                        <h3 id="tabela-titulo" class="text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">Resultados parciais por equipe</h3>
-                        <p class="mt-1 text-sm text-white/65"><span id="reported-fixtures">--</span> partidas do Nordeste Camp consideradas.</p>
+                        <h3 id="tabela-titulo"
+                            class="text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
+                            Resultados parciais por equipe</h3>
+                        <p class="mt-1 text-sm text-white/65"><span id="reported-fixtures">--</span> partidas do
+                            Nordeste Camp consideradas.</p>
                     </div>
                     <span class="border-l-2 border-amber-300 pl-3 text-sm text-white/65">Dados demonstrativos</span>
                 </div>
                 <div class="border-y border-white/15">
                     <table class="w-full table-fixed text-left text-sm">
-                        <caption class="sr-only">Resultados parciais das quatro equipes com base nas partidas do Nordeste Camp</caption>
-                        <thead class="border-b border-white/15 bg-white/[0.06] text-xs uppercase tracking-wider text-white/65">
+                        <caption class="sr-only">Resultados parciais das quatro equipes com base nas partidas do
+                            Nordeste Camp</caption>
+                        <thead
+                            class="border-b border-white/15 bg-white/[0.06] text-xs uppercase tracking-wider text-white/65">
                             <tr>
                                 <th scope="col" class="px-2 py-3 sm:px-4">Equipe</th>
                                 <th scope="col" class="hidden px-4 py-3 text-center sm:table-cell">J</th>
@@ -73,15 +81,22 @@
                         </thead>
                         <tbody id="team-standings" class="divide-y divide-white/10">
                             <tr class="bg-cyan-300/[0.08]" data-team-standing="Nordeste Camp">
-                                <th scope="row" class="px-2 py-4 font-bold sm:px-4">Nordeste Camp<span data-team-mobile-stats class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span></th>
+                                <th scope="row" class="px-2 py-4 font-bold sm:px-4">Nordeste Camp<span
+                                        data-team-mobile-stats
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span>
+                                </th>
                                 <td data-team-stat="played" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="wins" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="draws" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="losses" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
-                                <td data-team-stat="points" class="px-2 py-4 text-right text-lg font-extrabold sm:px-4">--</td>
+                                <td data-team-stat="points" class="px-2 py-4 text-right text-lg font-extrabold sm:px-4">
+                                    --</td>
                             </tr>
                             <tr data-team-standing="Sertão Fighters">
-                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Sertão Fighters<span data-team-mobile-stats class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span></th>
+                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Sertão Fighters<span
+                                        data-team-mobile-stats
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span>
+                                </th>
                                 <td data-team-stat="played" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="wins" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="draws" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
@@ -89,7 +104,10 @@
                                 <td data-team-stat="points" class="px-2 py-4 text-right font-bold sm:px-4">--</td>
                             </tr>
                             <tr data-team-standing="Bahia Titans">
-                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Bahia Titans<span data-team-mobile-stats class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span></th>
+                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Bahia Titans<span
+                                        data-team-mobile-stats
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span>
+                                </th>
                                 <td data-team-stat="played" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="wins" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="draws" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
@@ -97,7 +115,10 @@
                                 <td data-team-stat="points" class="px-2 py-4 text-right font-bold sm:px-4">--</td>
                             </tr>
                             <tr data-team-standing="Agreste Force">
-                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Agreste Force<span data-team-mobile-stats class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span></th>
+                                <th scope="row" class="px-2 py-4 font-semibold sm:px-4">Agreste Force<span
+                                        data-team-mobile-stats
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">Calculando...</span>
+                                </th>
                                 <td data-team-stat="played" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="wins" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
                                 <td data-team-stat="draws" class="hidden px-4 py-4 text-center sm:table-cell">--</td>
@@ -106,10 +127,44 @@
                             </tr>
                         </tbody>
                     </table>
+                    <section aria-labelledby="new-match-title"
+                        class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+                        <h2 id="new-match-title" class="text-xl font-bold text-white">Registrar nova partida</h2>
+
+                        <form id="match-form" novalidate class="mt-4 grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label for="match-team-score" class="block text-sm font-medium text-slate-200">Pontos do
+                                    Nordeste Camp</label>
+                                <input id="match-team-score" type="number" min="0" step="1" inputmode="numeric" required
+                                    aria-describedby="match-form-message"
+                                    class="mt-1 w-full rounded-lg border border-slate-600 bg-slate-950 px-3 py-2 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400">
+                            </div>
+                            <div>
+                                <label for="match-opponent-score"
+                                    class="block text-sm font-medium text-slate-200">Pontos do adversário</label>
+                                <input id="match-opponent-score" type="number" min="0" step="1" inputmode="numeric"
+                                    required aria-describedby="match-form-message"
+                                    class="mt-1 w-full rounded-lg border border-slate-600 bg-slate-950 px-3 py-2 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <button type="submit"
+                                    class="rounded-lg bg-emerald-500 px-4 py-2 font-semibold text-slate-950 hover:bg-emerald-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300">
+                                    Registrar partida
+                                </button>
+                            </div>
+                        </form>
+
+                        <p id="match-form-message" role="status" aria-live="polite" class="mt-4 text-sm"></p>
+                        <h3 class="mt-6 text-lg font-semibold text-white">Partidas registradas</h3>
+                        <p id="match-history-empty" class="mt-2 text-sm text-slate-400">Nenhuma partida registrada
+                            ainda.</p>
+                        <ol id="match-history" class="mt-3 space-y-2"></ol>
+                    </section>
                 </div>
             </section>
 
-            <section aria-labelledby="resumo-titulo" class="mb-8 rounded-xl border border-white/15 bg-purple-950/50 p-5 shadow-lg">
+            <section aria-labelledby="resumo-titulo"
+                class="mb-8 rounded-xl border border-white/15 bg-purple-950/50 p-5 shadow-lg">
                 <h3 id="resumo-titulo" class="text-xl font-bold">Resumo do Nordeste Camp</h3>
                 <dl class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
                     <div>
@@ -118,11 +173,13 @@
                     </div>
                     <div>
                         <dt class="text-sm text-white/70">Vitórias por equipe</dt>
-                        <dd class="mt-1 text-2xl font-extrabold"><span id="team-wins">--</span> de <span id="team-matches">--</span></dd>
+                        <dd class="mt-1 text-2xl font-extrabold"><span id="team-wins">--</span> de <span
+                                id="team-matches">--</span></dd>
                     </div>
                     <div>
                         <dt class="text-sm text-white/70">Categoria da equipe</dt>
-                        <dd id="team-classification" class="mt-1 text-xl font-extrabold" aria-live="polite">Calculando...</dd>
+                        <dd id="team-classification" class="mt-1 text-xl font-extrabold" aria-live="polite">
+                            Calculando...</dd>
                     </div>
                     <div>
                         <dt class="text-sm text-white/70">Pontos individuais</dt>
@@ -130,7 +187,8 @@
                     </div>
                     <div>
                         <dt class="text-sm text-white/70">Vitórias individuais</dt>
-                        <dd class="mt-1 text-2xl font-extrabold"><span id="solo-wins">--</span> de <span id="solo-matches">--</span></dd>
+                        <dd class="mt-1 text-2xl font-extrabold"><span id="solo-wins">--</span> de <span
+                                id="solo-matches">--</span></dd>
                     </div>
                     <div>
                         <dt class="text-sm text-white/70">Média por rodada</dt>
@@ -138,7 +196,9 @@
                     </div>
                 </dl>
                 <p class="mt-4 border-t border-white/15 pt-3 text-sm text-white/75">
-                    A pontuação e a média acima consideram somente as partidas por equipe. Vitória = 3 pontos, empate = 1 ponto e derrota = 0 pontos. Categoria: 4 a 6 vitórias = Campeã; 2 a 3 = Competitiva; 0 a 1 = Em treinamento.
+                    A pontuação e a média acima consideram somente as partidas por equipe. Vitória = 3 pontos, empate =
+                    1 ponto e derrota = 0 pontos. Categoria: 4 a 6 vitórias = Campeã; 2 a 3 = Competitiva; 0 a 1 = Em
+                    treinamento.
                 </p>
             </section>
 
@@ -146,15 +206,19 @@
                 <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
                     <div>
                         <p class="text-xs font-bold uppercase tracking-widest text-cyan-200">Tekken 7 · 1v1</p>
-                        <h3 id="individual-titulo" class="mt-1 text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">Duelos</h3>
-                        <p class="mt-1 text-sm text-white/65">Classificação individual dos jogadores. Vitória = 3 pontos; derrota = 0.</p>
+                        <h3 id="individual-titulo"
+                            class="mt-1 text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
+                            Duelos</h3>
+                        <p class="mt-1 text-sm text-white/65">Classificação individual dos jogadores. Vitória = 3
+                            pontos; derrota = 0.</p>
                     </div>
                     <span class="border-l-2 border-amber-300 pl-3 text-sm text-white/65">Tabela demonstrativa</span>
                 </div>
                 <div class="border-y border-white/15">
                     <table class="w-full table-fixed text-left text-sm">
                         <caption class="sr-only">Classificação individual demonstrativa dos Duelos 1v1</caption>
-                        <thead class="border-b border-white/15 bg-white/[0.06] text-xs uppercase tracking-wider text-white/65">
+                        <thead
+                            class="border-b border-white/15 bg-white/[0.06] text-xs uppercase tracking-wider text-white/65">
                             <tr>
                                 <th scope="col" class="w-12 px-2 py-3 sm:w-16 sm:px-4">Pos.</th>
                                 <th scope="col" class="px-2 py-3 sm:px-4">Jogador</th>
@@ -168,8 +232,11 @@
                         <tbody class="divide-y divide-white/10">
                             <tr class="bg-cyan-300/[0.08]">
                                 <td class="px-2 py-4 font-bold text-cyan-200 sm:px-4">1</td>
-                                <th scope="row" class="break-words px-2 py-4 font-bold sm:px-4">João Silva<span class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 5V · 1D</span></th>
-                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Sertão Fighters</td>
+                                <th scope="row" class="break-words px-2 py-4 font-bold sm:px-4">João Silva<span
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 5V ·
+                                        1D</span></th>
+                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Sertão
+                                    Fighters</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">6</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">5</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">1</td>
@@ -177,8 +244,11 @@
                             </tr>
                             <tr>
                                 <td class="px-2 py-4 font-semibold text-white/70 sm:px-4">2</td>
-                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Maria Costa<span class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 4V · 2D</span></th>
-                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Bahia Titans</td>
+                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Maria Costa<span
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 4V ·
+                                        2D</span></th>
+                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Bahia Titans
+                                </td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">6</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">4</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">2</td>
@@ -186,17 +256,24 @@
                             </tr>
                             <tr>
                                 <td class="px-2 py-4 font-semibold text-white/70 sm:px-4">3</td>
-                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Lucas Alves<span class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 2V · 4D</span></th>
-                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Agreste Force</td>
+                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Lucas Alves<span
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 2V ·
+                                        4D</span></th>
+                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Agreste Force
+                                </td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">6</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">2</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">4</td>
                                 <td class="px-2 py-4 text-right font-bold sm:px-4">6</td>
                             </tr>
-                            <tr id="solo-result" data-campaign-team="Nordeste Camp" data-matches="6" data-wins="1" data-points="3">
+                            <tr id="solo-result" data-campaign-team="Nordeste Camp" data-matches="6" data-wins="1"
+                                data-points="3">
                                 <td class="px-2 py-4 font-semibold text-white/70 sm:px-4">4</td>
-                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Ana Souza<span class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 1V · 5D</span></th>
-                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Nordeste Camp</td>
+                                <th scope="row" class="break-words px-2 py-4 font-semibold sm:px-4">Ana Souza<span
+                                        class="mt-1 block text-xs font-normal text-white/60 sm:hidden">6J · 1V ·
+                                        5D</span></th>
+                                <td class="break-words px-2 py-4 text-xs text-white/75 sm:px-4 sm:text-sm">Nordeste Camp
+                                </td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">6</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">1</td>
                                 <td class="hidden px-4 py-4 text-center sm:table-cell">5</td>
@@ -208,68 +285,113 @@
             </section>
 
             <div class="mb-4">
-                <h3 class="text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">Calendário por equipes</h3>
-                <p class="mt-1 text-sm text-white/65">Seis partidas do Nordeste Camp. Os placares e cálculos desta página são demonstrativos.</p>
+                <h3
+                    class="text-xl font-bold bg-gradient-to-r from-purple-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
+                    Calendário por equipes</h3>
+                <p class="mt-1 text-sm text-white/65">Seis partidas do Nordeste Camp. Os placares e cálculos desta
+                    página são demonstrativos.</p>
             </div>
             <ol class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 <li>
-                    <article id="match-1" data-match data-opponent-team="Sertão Fighters" data-team-score="2" data-opponent-score="0" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-1" data-match data-opponent-team="Sertão Fighters" data-team-score="2"
+                        data-opponent-score="0"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 1 · 1º turno</h3>
-                            <span id="match-1-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-1-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Sertão Fighters</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 2, Sertão Fighters 0">2 <span class="text-base font-medium text-white/60">–</span> 0</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Sertão Fighters</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 2, Sertão Fighters 0">2 <span
+                                class="text-base font-medium text-white/60">–</span> 0</p>
                     </article>
                 </li>
                 <li>
-                    <article id="match-2" data-match data-opponent-team="Agreste Force" data-team-score="1" data-opponent-score="3" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-2" data-match data-opponent-team="Agreste Force" data-team-score="1"
+                        data-opponent-score="3"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 2 · 1º turno</h3>
-                            <span id="match-2-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-2-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Agreste Force</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 1, Agreste Force 3">1 <span class="text-base font-medium text-white/60">–</span> 3</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Agreste Force</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 1, Agreste Force 3">1 <span
+                                class="text-base font-medium text-white/60">–</span> 3</p>
                     </article>
                 </li>
                 <li>
-                    <article id="match-3" data-match data-opponent-team="Bahia Titans" data-team-score="3" data-opponent-score="1" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-3" data-match data-opponent-team="Bahia Titans" data-team-score="3"
+                        data-opponent-score="1"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 3 · 1º turno</h3>
-                            <span id="match-3-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-3-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Bahia Titans</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 3, Bahia Titans 1">3 <span class="text-base font-medium text-white/60">–</span> 1</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Bahia Titans</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 3, Bahia Titans 1">3 <span
+                                class="text-base font-medium text-white/60">–</span> 1</p>
                     </article>
                 </li>
                 <li>
-                    <article id="match-4" data-match data-opponent-team="Bahia Titans" data-team-score="7" data-opponent-score="1" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-4" data-match data-opponent-team="Bahia Titans" data-team-score="7"
+                        data-opponent-score="1"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 4 · 2º turno</h3>
-                            <span id="match-4-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-4-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Bahia Titans</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 7, Bahia Titans 1">7 <span class="text-base font-medium text-white/60">–</span> 1</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Bahia Titans</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 7, Bahia Titans 1">7 <span
+                                class="text-base font-medium text-white/60">–</span> 1</p>
                     </article>
                 </li>
                 <li>
-                    <article id="match-5" data-match data-opponent-team="Sertão Fighters" data-team-score="2" data-opponent-score="1" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-5" data-match data-opponent-team="Sertão Fighters" data-team-score="2"
+                        data-opponent-score="1"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 5 · 2º turno</h3>
-                            <span id="match-5-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-5-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Sertão Fighters</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 2, Sertão Fighters 1">2 <span class="text-base font-medium text-white/60">–</span> 1</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Sertão Fighters</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 2, Sertão Fighters 1">2 <span
+                                class="text-base font-medium text-white/60">–</span> 1</p>
                     </article>
                 </li>
                 <li>
-                    <article id="match-6" data-match data-opponent-team="Agreste Force" data-team-score="3" data-opponent-score="0" class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
+                    <article id="match-6" data-match data-opponent-team="Agreste Force" data-team-score="3"
+                        data-opponent-score="0"
+                        class="h-full rounded-xl border border-white/15 bg-white/10 p-5 shadow-lg">
                         <div class="flex items-center justify-between gap-3">
                             <h3 class="font-bold">Rodada 6 · 2º turno</h3>
-                            <span id="match-6-result" data-match-result class="rounded-full px-3 py-1 text-sm font-semibold" aria-live="polite">Calculando...</span>
+                            <span id="match-6-result" data-match-result
+                                class="rounded-full px-3 py-1 text-sm font-semibold"
+                                aria-live="polite">Calculando...</span>
                         </div>
-                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span class="sr-only">contra</span> Agreste Force</p>
-                        <p data-score-display class="mt-1 text-2xl font-extrabold" aria-label="Nordeste Camp 3, Agreste Force 0">3 <span class="text-base font-medium text-white/60">–</span> 0</p>
+                        <p class="mt-4 text-sm text-white/70">Nordeste Camp <span aria-hidden="true">vs.</span><span
+                                class="sr-only">contra</span> Agreste Force</p>
+                        <p data-score-display class="mt-1 text-2xl font-extrabold"
+                            aria-label="Nordeste Camp 3, Agreste Force 0">3 <span
+                                class="text-base font-medium text-white/60">–</span> 0</p>
                     </article>
                 </li>
             </ol>
@@ -299,6 +421,7 @@
         </div>
     </footer>
 
-    <script src="./script.js" defer></script>
+    <script type="module" src="../dist/script.js"></script>
 </body>
+
 </html>
